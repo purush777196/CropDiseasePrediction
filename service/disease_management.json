@@ -1,0 +1,412 @@
+{
+  "generic": {
+    "actions": [
+      "Remove heavily infected leaves and destroy away from the field.",
+      "Avoid overhead irrigation in late evening; keep foliage dry.",
+      "Improve airflow by spacing and pruning where applicable."
+    ],
+    "prevention": [
+      "Use disease-free seed/seedlings and clean tools regularly.",
+      "Follow crop rotation with non-host crops for at least one season.",
+      "Avoid waterlogging and maintain balanced soil moisture."
+    ],
+    "fertilizers": [
+      "Apply well-decomposed FYM/compost before planting.",
+      "Use split NPK doses based on local soil test recommendations.",
+      "Supplement micronutrients (Zn, B, Mg) if deficiency symptoms appear."
+    ],
+    "pesticides": [
+      "Copper oxychloride or copper hydroxide based products.",
+      "Mancozeb/chlorothalonil based protectant fungicide rotation.",
+      "Use insecticidal soap/neem-based products for soft-bodied pests."
+    ]
+  },
+  "crop_prevention": {
+    "Cashew": {
+      "prevention": [
+        "Prune canopy after harvest to improve light and ventilation.",
+        "Collect and destroy infected panicles and fallen debris.",
+        "Maintain orchard sanitation before flowering flush."
+      ],
+      "fertilizers": [
+        "Apply NPK in two splits: pre-monsoon and post-monsoon.",
+        "Add farmyard manure/compost around the drip line annually.",
+        "Spray micronutrient mix during vegetative flush if needed."
+      ]
+    },
+    "Cassava": {
+      "prevention": [
+        "Use clean stem cuttings from healthy mother plants.",
+        "Rogue out virus-infected plants early to reduce spread.",
+        "Manage whitefly vectors and weeds around the field."
+      ],
+      "fertilizers": [
+        "Apply basal phosphorus and potassium before planting.",
+        "Top-dress nitrogen in 2 splits during early growth.",
+        "In low-fertility soils, include magnesium and zinc supplementation."
+      ]
+    },
+    "Corn": {
+      "prevention": [
+        "Use tolerant hybrids and avoid continuous monocropping.",
+        "Remove crop residues carrying rust/blight inoculum.",
+        "Ensure proper plant spacing for air movement."
+      ],
+      "fertilizers": [
+        "Apply recommended NPK with nitrogen in 2 to 3 splits.",
+        "Apply zinc sulfate in Zn-deficient soils.",
+        "Maintain potassium levels to improve disease tolerance."
+      ]
+    },
+    "Maize": {
+      "prevention": [
+        "Scout weekly for armyworm and leaf-feeding pests.",
+        "Use pheromone traps and destroy egg masses where possible.",
+        "Keep field borders weed-free to reduce alternate hosts."
+      ],
+      "fertilizers": [
+        "Use balanced NPK and avoid excessive nitrogen alone.",
+        "Top-dress nitrogen at knee-high and tasseling stages.",
+        "Apply organic matter to improve root vigor and resilience."
+      ]
+    },
+    "Potato": {
+      "prevention": [
+        "Use certified seed tubers and avoid injured planting material.",
+        "Avoid late irrigation that keeps foliage wet overnight.",
+        "Destroy cull piles and volunteer potato plants."
+      ],
+      "fertilizers": [
+        "Apply potassium-rich fertilization for tuber quality.",
+        "Split nitrogen applications to reduce foliar disease pressure.",
+        "Use calcium and boron support in deficient soils."
+      ]
+    },
+    "Rice": {
+      "prevention": [
+        "Maintain optimum spacing and avoid excessive nitrogen.",
+        "Use clean seed and treat seed before sowing/transplanting.",
+        "Maintain proper drainage in nursery and field."
+      ],
+      "fertilizers": [
+        "Apply NPK as per growth stages; avoid high late N doses.",
+        "Use silica/potassium support where blast pressure is high.",
+        "Correct zinc deficiency early in standing crop."
+      ]
+    },
+    "Sugarcane": {
+      "prevention": [
+        "Use healthy setts and treat seed cane before planting.",
+        "Remove and destroy infected clumps promptly.",
+        "Ensure field drainage to reduce root and stalk disease incidence."
+      ],
+      "fertilizers": [
+        "Apply recommended NPK with organics at planting.",
+        "Split nitrogen doses during tillering and grand growth stage.",
+        "Apply biofertilizers (Azotobacter/PSB) where available."
+      ]
+    },
+    "Tomato": {
+      "prevention": [
+        "Stake and prune lower leaves to reduce soil splash infection.",
+        "Use mulch and drip irrigation to keep foliage dry.",
+        "Rotate with non-solanaceous crops for at least one season."
+      ],
+      "fertilizers": [
+        "Apply basal phosphorus and potassium at transplanting.",
+        "Split nitrogen through fertigation or side-dressing.",
+        "Use calcium and boron sprays to support fruit and foliage health."
+      ]
+    },
+    "Wheat": {
+      "prevention": [
+        "Use rust-tolerant varieties where available.",
+        "Avoid late sowing in rust-prone regions.",
+        "Remove volunteer wheat and grassy weeds around field edges."
+      ],
+      "fertilizers": [
+        "Apply balanced NPK with split nitrogen doses.",
+        "Ensure sulfur and zinc are adequate in deficient soils.",
+        "Avoid over-fertilization with nitrogen alone."
+      ]
+    }
+  },
+  "disease_guides": {
+    "anthracnose": {
+      "actions": [
+        "Prune and destroy infected twigs/leaves and sanitize pruning tools.",
+        "Start protectant spray at early symptom stage and repeat as per label.",
+        "Avoid dense canopy and long leaf wetness period."
+      ],
+      "pesticides": [
+        "Mancozeb",
+        "Copper oxychloride",
+        "Azoxystrobin or difenoconazole rotation"
+      ]
+    },
+    "gumosis": {
+      "actions": [
+        "Scrape affected bark lightly and apply wound-protectant paste.",
+        "Improve drainage and avoid trunk injuries.",
+        "Disinfect tools after each tree."
+      ],
+      "pesticides": [
+        "Copper-based wound dressing",
+        "Metalaxyl + mancozeb soil drench where advised",
+        "Trichoderma-based biocontrol around root zone"
+      ]
+    },
+    "leaf miner": {
+      "actions": [
+        "Remove heavily mined leaves in early infestation.",
+        "Use yellow sticky traps to monitor adult activity.",
+        "Conserve beneficial parasitoids by avoiding unnecessary sprays."
+      ],
+      "pesticides": [
+        "Spinosad",
+        "Abamectin",
+        "Neem-based azadirachtin formulations"
+      ]
+    },
+    "red rust": {
+      "actions": [
+        "Remove infected foliage and reduce orchard humidity.",
+        "Start fungicide spray at first visible rust pustules.",
+        "Repeat with rotation to avoid resistance."
+      ],
+      "pesticides": [
+        "Propiconazole",
+        "Hexaconazole",
+        "Mancozeb"
+      ]
+    },
+    "bacterial blight": {
+      "actions": [
+        "Use clean planting material and avoid handling plants when wet.",
+        "Remove infected plants/leaves to reduce inoculum.",
+        "Avoid excess nitrogen that drives susceptible soft growth."
+      ],
+      "pesticides": [
+        "Copper hydroxide",
+        "Copper oxychloride",
+        "Streptocycline or local approved bactericide (where permitted)"
+      ]
+    },
+    "mosaic": {
+      "actions": [
+        "Rogue infected plants early and control vectors immediately.",
+        "Use reflective mulch or barrier crops where possible.",
+        "Maintain strict weed control around crop."
+      ],
+      "pesticides": [
+        "Imidacloprid/Thiamethoxam for vector control (as per label)",
+        "Neem oil/azadirachtin for early vector suppression",
+        "Mineral oils to reduce virus transmission"
+      ]
+    },
+    "common rust": {
+      "actions": [
+        "Scout lower leaves and spray at early rust appearance.",
+        "Prefer resistant varieties in next season.",
+        "Avoid prolonged leaf wetness from irrigation."
+      ],
+      "pesticides": [
+        "Tebuconazole",
+        "Propiconazole",
+        "Azoxystrobin + triazole mixtures"
+      ]
+    },
+    "gray leaf spot": {
+      "actions": [
+        "Remove infected residues and improve airflow.",
+        "Apply fungicide at threshold-level symptoms.",
+        "Follow rotation with non-host crops."
+      ],
+      "pesticides": [
+        "Azoxystrobin",
+        "Pyraclostrobin",
+        "Mancozeb"
+      ]
+    },
+    "leaf blight": {
+      "actions": [
+        "Remove infected leaves and avoid excess nitrogen.",
+        "Apply foliar fungicide at initial lesion stage.",
+        "Maintain balanced irrigation without prolonged humidity."
+      ],
+      "pesticides": [
+        "Mancozeb",
+        "Chlorothalonil",
+        "Propiconazole"
+      ]
+    },
+    "armyworm": {
+      "actions": [
+        "Scout whorl and underside of leaves for larvae/egg masses.",
+        "Handpick and destroy egg masses in early stage.",
+        "Use pheromone traps and timely targeted spray."
+      ],
+      "pesticides": [
+        "Emamectin benzoate",
+        "Spinetoram",
+        "Chlorantraniliprole"
+      ]
+    },
+    "leaf beetle": {
+      "actions": [
+        "Monitor leaf damage and treat at economic threshold.",
+        "Encourage natural predators and reduce broad-spectrum overuse.",
+        "Keep field borders clean."
+      ],
+      "pesticides": [
+        "Lambda-cyhalothrin",
+        "Cypermethrin",
+        "Neem-based formulations"
+      ]
+    },
+    "streak virus": {
+      "actions": [
+        "Rogue infected plants early and control vectors.",
+        "Use tolerant varieties in next cycle.",
+        "Maintain synchronized planting in locality if possible."
+      ],
+      "pesticides": [
+        "Vector control via approved systemic insecticides",
+        "Neem/biopesticide support in early stage",
+        "No curative pesticide for virus; focus on prevention"
+      ]
+    },
+    "early blight": {
+      "actions": [
+        "Remove lower infected leaves and reduce splash irrigation.",
+        "Start preventive spray at first lesions.",
+        "Use mulch and crop rotation to reduce inoculum."
+      ],
+      "pesticides": [
+        "Mancozeb",
+        "Chlorothalonil",
+        "Azoxystrobin + difenoconazole"
+      ]
+    },
+    "late blight": {
+      "actions": [
+        "Immediately remove severely affected foliage/plots.",
+        "Use forecast-based spray schedule in humid weather.",
+        "Avoid overhead irrigation and crowded canopy."
+      ],
+      "pesticides": [
+        "Metalaxyl + mancozeb",
+        "Cymoxanil + mancozeb",
+        "Mandipropamid"
+      ]
+    },
+    "brown spot": {
+      "actions": [
+        "Correct nutrient deficiencies, especially potassium and silica where needed.",
+        "Reduce plant stress and maintain proper field sanitation.",
+        "Spray protectant fungicide at symptom onset."
+      ],
+      "pesticides": [
+        "Mancozeb",
+        "Propiconazole",
+        "Tricyclazole (where approved for target crop)"
+      ]
+    },
+    "leaf blast": {
+      "actions": [
+        "Avoid excess late nitrogen and dense canopy.",
+        "Apply fungicide at early blast lesions.",
+        "Use clean seed and resistant varieties where available."
+      ],
+      "pesticides": [
+        "Tricyclazole",
+        "Isoprothiolane",
+        "Azoxystrobin"
+      ]
+    },
+    "neck blast": {
+      "actions": [
+        "Protect crop around booting to heading stage.",
+        "Ensure timely fungicide spray before neck infection peaks.",
+        "Avoid excessive nitrogen at late stage."
+      ],
+      "pesticides": [
+        "Tricyclazole",
+        "Tebuconazole",
+        "Azoxystrobin"
+      ]
+    },
+    "red rot": {
+      "actions": [
+        "Remove and destroy infected canes and nearby stool.",
+        "Use disease-free setts and sett treatment before planting.",
+        "Improve drainage and avoid ratooning severely infected plots."
+      ],
+      "pesticides": [
+        "Carbendazim sett dip (where approved)",
+        "Copper-based sanitation sprays",
+        "Trichoderma-based biological support"
+      ]
+    },
+    "leaf curl": {
+      "actions": [
+        "Control whitefly vectors from nursery stage.",
+        "Remove infected plants early and manage weeds.",
+        "Use sticky traps and reflective mulch in open field."
+      ],
+      "pesticides": [
+        "Imidacloprid",
+        "Thiamethoxam",
+        "Neem oil + soap spray"
+      ]
+    },
+    "septoria": {
+      "actions": [
+        "Remove infected lower leaves and improve staking/pruning.",
+        "Avoid splash irrigation and overcrowding.",
+        "Start protectant spray early and rotate chemistries."
+      ],
+      "pesticides": [
+        "Chlorothalonil",
+        "Mancozeb",
+        "Azoxystrobin"
+      ]
+    },
+    "verticillium": {
+      "actions": [
+        "Remove severely wilted plants and avoid moving contaminated soil.",
+        "Use crop rotation and solarization where feasible.",
+        "Improve soil organic matter and drainage."
+      ],
+      "pesticides": [
+        "No strong curative foliar option; focus on soil and preventive management",
+        "Biocontrol products with Trichoderma spp.",
+        "Seedling/root-zone protectants as locally approved"
+      ]
+    },
+    "yellow rust": {
+      "actions": [
+        "Scout early and spray at first stripe symptoms.",
+        "Use resistant varieties next season.",
+        "Avoid late sowing in rust-prone regions."
+      ],
+      "pesticides": [
+        "Propiconazole",
+        "Tebuconazole",
+        "Triadimefon"
+      ]
+    },
+    "default": {
+      "actions": [
+        "Remove infected leaves and maintain field sanitation.",
+        "Start preventive spray schedule based on local advisory.",
+        "Reduce humidity around canopy and avoid water stress."
+      ],
+      "pesticides": [
+        "Copper-based products",
+        "Mancozeb/chlorothalonil rotation",
+        "Crop-specific systemic fungicide/insecticide as advised locally"
+      ]
+    }
+  }
+}

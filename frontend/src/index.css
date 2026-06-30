@@ -1,0 +1,265 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #2E7D32;
+  --color-secondary: #4CAF50;
+  --color-accent: #81C784;
+  --color-surface: #f5fbf4;
+  --color-card: rgba(255, 255, 255, 0.82);
+  --color-card-solid: #ffffff;
+  --color-text: #17361b;
+  --color-text-muted: #5e6f63;
+  --color-border: rgba(46, 125, 50, 0.12);
+  --color-success: #2e7d32;
+  --color-warning: #d97706;
+  --color-danger: #b42318;
+  --radius-card: 28px;
+  --shadow-soft: 0 18px 50px rgba(15, 23, 42, 0.08);
+  --shadow-lift: 0 24px 70px rgba(46, 125, 50, 0.16);
+  --font-heading: 'Poppins', sans-serif;
+  --font-body: 'Poppins', sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-body);
+  color: var(--color-text);
+  background:
+    radial-gradient(circle at top left, rgba(129, 199, 132, 0.28), transparent 28%),
+    radial-gradient(circle at top right, rgba(76, 175, 80, 0.18), transparent 24%),
+    linear-gradient(180deg, #f8fff8 0%, #eef9ef 42%, #f4fbf4 100%);
+  min-height: 100vh;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body::before {
+  content: '';
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  background-image: linear-gradient(rgba(255, 255, 255, 0.18) 1px, transparent 1px), linear-gradient(90deg, rgba(255, 255, 255, 0.18) 1px, transparent 1px);
+  background-size: 72px 72px;
+  mask-image: linear-gradient(to bottom, rgba(0, 0, 0, 0.2), transparent 58%);
+  opacity: 0.35;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+}
+
+::selection {
+  background: rgba(46, 125, 50, 0.2);
+}
+
+::-webkit-scrollbar {
+  width: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(46, 125, 50, 0.28);
+  border-radius: 999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(46, 125, 50, 0.46);
+}
+
+.glass-panel {
+  background: var(--color-card);
+  backdrop-filter: blur(24px);
+  border: 1px solid rgba(255, 255, 255, 0.66);
+  box-shadow: var(--shadow-soft);
+}
+
+.surface-card {
+  background: var(--color-card);
+  backdrop-filter: blur(22px);
+  border: 1px solid var(--color-border);
+  box-shadow: var(--shadow-soft);
+}
+
+.hover-lift {
+  transition: transform 220ms ease, box-shadow 220ms ease, border-color 220ms ease;
+}
+
+.hover-lift:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-lift);
+}
+
+.gradient-green {
+  background: linear-gradient(135deg, #2E7D32 0%, #4CAF50 50%, #81C784 100%);
+}
+
+.gradient-soft {
+  background: linear-gradient(135deg, rgba(46, 125, 50, 0.08), rgba(129, 199, 132, 0.18));
+}
+
+.gradient-rainbow-green {
+  background: linear-gradient(135deg, #2E7D32 0%, #66BB6A 45%, #A5D6A7 100%);
+}
+
+.btn-primary {
+  background: linear-gradient(135deg, #2E7D32, #4CAF50);
+  color: white;
+  box-shadow: 0 18px 30px rgba(46, 125, 50, 0.22);
+}
+
+.btn-secondary {
+  background: white;
+  color: var(--color-text);
+  border: 1px solid rgba(46, 125, 50, 0.12);
+}
+
+.focus-ring:focus-visible {
+  outline: none;
+  box-shadow: 0 0 0 4px rgba(76, 175, 80, 0.18);
+}
+
+@keyframes floaty {
+  0%, 100% { transform: translateY(0px); }
+  50% { transform: translateY(-8px); }
+}
+
+@keyframes fade-up {
+  from { opacity: 0; transform: translateY(18px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes pulse-soft {
+  0%, 100% { transform: scale(1); opacity: 0.92; }
+  50% { transform: scale(1.04); opacity: 1; }
+}
+
+@keyframes shimmer {
+  0% { background-position: -200% 0; }
+  100% { background-position: 200% 0; }
+}
+
+.animate-floaty {
+  animation: floaty 4s ease-in-out infinite;
+}
+
+.animate-fade-up {
+  animation: fade-up 560ms ease-out both;
+}
+
+.animate-pulse-soft {
+  animation: pulse-soft 3s ease-in-out infinite;
+}
+
+.animate-shimmer {
+  background: linear-gradient(90deg, rgba(230, 243, 231, 0.4) 25%, rgba(202, 232, 205, 0.9) 50%, rgba(230, 243, 231, 0.4) 75%);
+  background-size: 200% 100%;
+  animation: shimmer 1.6s infinite;
+}
+
+/* Scan line animation for camera overlay */
+@keyframes scan-line {
+  0% { top: 0; }
+  50% { top: 100%; }
+  100% { top: 0; }
+}
+
+.animate-scan-line {
+  animation: scan-line 2.4s ease-in-out infinite;
+}
+
+/* Bounce-in for modal / result cards */
+@keyframes bounce-in {
+  0% { opacity: 0; transform: scale(0.9); }
+  60% { opacity: 1; transform: scale(1.02); }
+  100% { transform: scale(1); }
+}
+
+.animate-bounce-in {
+  animation: bounce-in 420ms ease-out both;
+}
+
+/* Drag-over glow for upload zone */
+@keyframes drag-glow {
+  0%, 100% { box-shadow: 0 0 0 0 rgba(46,125,50,0.15); }
+  50% { box-shadow: 0 0 0 16px rgba(46,125,50,0.08); }
+}
+
+.animate-drag-glow {
+  animation: drag-glow 1.2s ease-in-out infinite;
+}
+
+/* Three-column Home grid */
+.home-grid {
+  display: grid;
+  grid-template-columns: 280px 1fr 300px;
+  gap: 24px;
+  align-items: start;
+}
+
+@media (max-width: 1279px) {
+  .home-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+  .home-grid > :nth-child(3) {
+    grid-column: 1 / -1;
+  }
+}
+
+@media (max-width: 767px) {
+  .home-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media print {
+  /* Hide elements that shouldn't be printed */
+  .no-print, header, nav, .btn-primary, .btn-secondary {
+    display: none !important;
+  }
+
+  /* Reset layout for printing */
+  body, main, .surface-card {
+    background: transparent !important;
+    box-shadow: none !important;
+    color: #000 !important;
+  }
+
+  .surface-card {
+    border: 1px solid #ccc !important;
+    break-inside: avoid;
+    margin-bottom: 15px !important;
+    padding: 10px !important;
+  }
+
+  /* Format the history items specifically for PDF */
+  .print-container {
+    display: block !important;
+    width: 100% !important;
+  }
+
+  .print-item {
+    display: flex !important;
+    align-items: flex-start !important;
+    page-break-inside: avoid;
+  }
+}
