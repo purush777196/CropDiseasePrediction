@@ -1,159 +1,306 @@
----
-title: CDIApp
-emoji: 🏆
-colorFrom: red
-colorTo: black
-sdk: gradio
-sdk_version: 5.4.0
-app_file: app.py
-pinned: false
-license: apache-2.0
+# 🌿 Crop Disease Prediction System
+
+An AI-powered Crop Disease Prediction System that helps farmers identify crop diseases from leaf images using Deep Learning. The application provides disease prediction, confidence score, treatment recommendations, weather information, and market prices through a user-friendly web interface.
+
 ---
 
-# Plant Disease Classification
+## 🚀 Features
 
-> **✅ STATUS: 100% FUNCTIONAL** - All critical issues resolved (Feb 22, 2026)  
+- 🌱 Detect crop diseases from leaf images
+- 🤖 Deep Learning model using EfficientNet-B0
+- 📊 Confidence score for predictions
+- 💊 Treatment and prevention recommendations
+- 🌦 Weather information
+- 💰 Market price information
+- 📜 Prediction history
+- 🌍 Multi-language support
+- 🔐 User authentication
+- 📱 Responsive React frontend
 
-This is a deep learning project for classifying plant diseases from images. It uses a convolutional neural network (MobileNetV3) trained on a dataset of plant disease images across multiple crops including cashew, cassava, corn, maize, potato, rice, sugarcane, tomato, and wheat.
+---
 
-## Quick Start
+## 🛠 Tech Stack
 
-**Test the app:**
+### Frontend
+- React.js
+- Vite
+- Axios
+- CSS
+
+### Backend
+- Node.js
+- Express.js
+- MongoDB
+- Multer
+
+### AI Service
+- Python
+- Flask
+- PyTorch
+- EfficientNet-B0
+- Pillow
+- TorchVision
+
+---
+
+## 📂 Project Structure
+
+```text
+CropDiseasePredictionApp-main/
+│
+├── frontend/          # React Frontend
+├── backend/           # Express Backend
+├── service/           # Flask Prediction API
+├── ml/                # Deep Learning Model
+├── acfg/              # Configuration Files
+├── docs/              # Documentation
+├── README.md
+└── requirements.txt
+```
+
+---
+
+## 🧠 Deep Learning Model
+
+- Architecture: EfficientNet-B0
+- Framework: PyTorch
+- Input Size: 224 × 224
+- Dataset: Multi-crop Disease Dataset
+- Number of Classes: 42
+- Test Accuracy: **85.92%**
+
+---
+
+## ⚙️ Installation
+
+### Clone Repository
+
 ```bash
-python ml/test_app.py
-# Or double-click: TEST_APP.bat (Windows)
+git clone https://github.com/purush777196/CropDiseasePrediction.git
+cd CropDiseasePrediction
 ```
 
-**Run the app:**
+---
+
+### Backend Setup
+
 ```bash
-python app.py
-# Or double-click: START_APP.bat (Windows)
+cd backend
+npm install
+npm run dev
 ```
 
-The web interface will open at: http://localhost:7860
+---
 
-## Features
+### Frontend Setup
 
-- Train a disease classification model using PyTorch Lightning
-- Support for training on minimal datasets (quick testing) or full datasets (39 disease classes)
-- Run inference on new images through a Gradio web interface
-- Get disease predictions and remedies for infected plants
-- Automatic dataset organization and splitting
-
-## Installation
-
-1. Clone the repository:
-
-```
-git clone https://github.com/username/plant-disease-classifier.git
+```bash
+cd frontend
+npm install
+npm run dev
 ```
 
-2. Install dependencies:
+---
 
-```
-cd plant-disease-classifier
-pip install -r ml/requirements.txt
-```
+### Python Service Setup
 
-## Usage
+Create a virtual environment
 
-### Data Preparation
-
-Organize your image data into folders for each disease class, for example:
-
-```
-data/
-  healthy/
-    image1.jpg
-    image2.jpg
-    ...
-  disease_a/
-    image1.jpg
-    image2.jpg
-    ...
-  disease_b/
-    ...
+```bash
+python -m venv .venv
 ```
 
-#### Download dataset from Kaggle
+Activate
 
-You can automatically download the public dataset used for this project from Kaggle and prepare it into the `data/` layout expected by training.
+Windows
 
-1. Ensure Kaggle credentials are available:
-
-```
-set KAGGLE_USERNAME=your_username
-set KAGGLE_KEY=your_key
+```bash
+.venv\Scripts\activate
 ```
 
-Or place `kaggle.json` in your user `~/.kaggle/` directory.
+Linux/Mac
 
-2. Run the helper script (default dataset is `nileshbhanot/cropdiseaseprediction`):
-
-```
-python scripts/download_dataset.py --dataset nileshbhanot/cropdiseaseprediction --output-dir data/
+```bash
+source .venv/bin/activate
 ```
 
-The script downloads and extracts the dataset, then copies images into `data/<class>/` folders.
+Install dependencies
 
-
-### Training
-
-To train the disease classification model, use the following commands:
-
-**Option 1: Quick training on minimal dataset (4 classes, ~10 images each)**
-
-```
-python ml/train_classifier.py --minimal --epochs 2
+```bash
+pip install -r requirements.txt
 ```
 
-**Option 2: Full training on all 39 classes**
+Run Flask API
 
-First, ensure your dataset is organized in the following structure:
-```
-ml/input/PlantDiseaseClassificationDataset/
-  train/
-    class1/
-    class2/
-    ...
-  valid/
-    class1/
-    class2/
-    ...
-  test/
-    class1/
-    class2/
-    ...
+```bash
+python -m service.api
 ```
 
-Then run:
+---
 
-```
-python ml/train_classifier.py --epochs 25
-```
+## Environment Variables
 
-To set up the dataset automatically from the CropDiseasePrediction folder, run:
-```
-python ml/setup_4classes.py        # For minimal dataset
-python ml/setup_dataset.py         # For full dataset
-```
+### Backend (.env)
 
-The trained model will be saved to `lightning_logs/version_X/checkpoints/` directory.
-
-### Inference
-
-To launch the web interface for running inference on new images:
-
-```
-python app.py
+```env
+PORT=5000
+MONGO_URI=YOUR_MONGODB_URI
+JWT_SECRET=YOUR_SECRET
+PYTHON_API_URL=http://127.0.0.1:5001
 ```
 
-Then open `http://localhost:7860` in your web browser. You can upload images and see the predicted disease class and recommended remedy.
+---
 
-## Contributing
+## Run Application
 
-Contributions are welcome! Please open an issue or submit a pull request.
+Start all services
+
+### Terminal 1
+
+```bash
+cd backend
+npm run dev
+```
+
+### Terminal 2
+
+```bash
+cd frontend
+npm run dev
+```
+
+### Terminal 3
+
+```bash
+python -m service.api
+```
+
+---
+
+## API Endpoints
+
+### Disease Prediction
+
+```
+POST /api/predict
+```
+
+Upload a crop image to predict disease.
+
+---
+
+### Weather
+
+```
+GET /api/weather
+```
+
+---
+
+### Market Prices
+
+```
+GET /api/market
+```
+
+---
+
+### Prediction History
+
+```
+GET /api/history
+```
+
+---
+
+## Screenshots
+
+### Home Page
+
+(Add screenshot here)
+
+---
+
+### Disease Prediction
+
+(Add screenshot here)
+
+---
+
+### Weather Page
+
+(Add screenshot here)
+
+---
+
+### Market Prices
+
+(Add screenshot here)
+
+---
+
+## Future Enhancements
+
+- Mobile Application
+- Offline Prediction
+- Voice Assistant
+- Fertilizer Recommendation
+- Pesticide Recommendation
+- Disease Severity Detection
+- IoT Sensor Integration
+- Drone-based Crop Monitoring
+- Cloud Deployment
+- Real-time Alerts
+
+---
+
+## Project Workflow
+
+```text
+Leaf Image
+     │
+     ▼
+React Frontend
+     │
+     ▼
+Node.js Backend
+     │
+     ▼
+Flask API
+     │
+     ▼
+EfficientNet-B0 Model
+     │
+     ▼
+Prediction Result
+     │
+     ▼
+Treatment Recommendation
+```
+
+---
+
+## Repository
+
+GitHub Repository
+
+https://github.com/purush777196/CropDiseasePrediction
+
+---
+
+## Author
+
+**Purush**
+
+B.Tech Artificial Intelligence & Data Science
+
+Vasireddy Venkatadri Institute of Technology (VVIT)
+
+GitHub:
+https://github.com/purush777196
+
+---
 
 ## License
 
-This project is licensed under the [MIT License](LICENSE).
+This project is developed for educational and research purposes.
